@@ -1,0 +1,28 @@
+[project]
+name = "mini-transformer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Will", email = "62968777+willkn@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "einops>=0.8.2",
+    "numpy>=2.5.1",
+    "torch>=2.13.0",
+    "tqdm>=4.70.0",
+    "triton>=3.7.1",
+]
+
+[project.scripts]
+mini-transformer = "mini_transformer:main"
+
+[build-system]
+requires = ["uv_build>=0.9.17,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]
