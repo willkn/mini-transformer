@@ -1,9 +1,9 @@
 # mini-transformer
 
 A decoder-only transformer language model implemented from scratch in
-PyTorch — no `nn.TransformerEncoder`, no borrowed reference implementation.
+PyTorch.
 Small enough to train end-to-end on a laptop CPU. Ships with two interchangeable
-architectures: a standard "vanilla" transformer, and a modern path modeled on
+architectures: a GPT-2 style transformer, and a modern architecture modeled on
 OpenAI's **gpt-oss** models.
 
 ## Architectures
@@ -17,17 +17,15 @@ OpenAI's **gpt-oss** models.
 | Feedforward | GELU MLP | SwiGLU |
 | Normalization | RMSNorm | RMSNorm |
 
-Both share the same block/model scaffolding; switching is a config change:
+Switching models is simply a config change:
 
 ```python
 from mini_transformer.config import TransformerConfig, gpt_oss_style_config
 from mini_transformer.model import TransformerLM
 
-model = TransformerLM(TransformerConfig(vocab_size=1000))       # vanilla
+model = TransformerLM(TransformerConfig(vocab_size=1000))       # vanilla gpt2
 model = TransformerLM(gpt_oss_style_config(vocab_size=1000))    # gpt-oss style
 ```
-
-Also implemented: incremental decoding via a KV cache (`generate(..., use_cache=True)`).
 
 ## Setup
 
