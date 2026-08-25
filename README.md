@@ -81,14 +81,6 @@ uv run pytest -v
 ```
 
 ## Roadmap
-
-- Mixture-of-experts feedforward
 - YaRN-style RoPE scaling for context extension
 - Mixed precision, gradient accumulation/checkpointing
-- A real BPE tokenizer in place of the current char-level one
-
-## Related
-
-A companion repo, `triton-basics`, has hand-written Triton kernels
-(elementwise ops through a fused RMSNorm kernel), checked against
-[LinkedIn's Liger-Kernel](https://github.com/linkedin/Liger-Kernel).
+- +BPE tokenizer in place of the current char-level one
