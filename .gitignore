@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Test cache
+.pytest_cache/
+
+# Training artifacts (regenerate with train.py — see README)
+checkpoints/
+*.log
+data/*.txt
+scratch_*.py
