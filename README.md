@@ -1,10 +1,9 @@
 # mini-transformer
 
 A decoder-only transformer language model implemented from scratch in
-PyTorch — no `nn.TransformerEncoder`, no borrowed reference implementation.
-Small enough to train end-to-end on a laptop CPU. Ships with two interchangeable
-architectures: a standard "vanilla" transformer, and a modern path modeled on
-OpenAI's **gpt-oss** models.
+PyTorch, small enough to train on a laptop GPU. This project started off as an implementation of the GPT2 architecture 
+but was eventually migrated to a GPT-OSS style architecture through the addition of
+RoPE (ROtary Positional Encodings), GQA (Grouped Query Attention), sliding window attention and attention sinks.    
 
 ## Architectures
 
